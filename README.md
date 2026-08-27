@@ -103,6 +103,22 @@ pyinstaller BusSystem.spec
 
 The EXE will be generated in the `dist/` folder.
 
+## 🤝 Contributing
+
+Contributions are welcome! Whether it's a bug fix, new feature, or documentation improvement — feel free to jump in.
+
+1. **Fork** the repo
+2. **Create** a feature branch (`git checkout -b feature/awesome-feature`)
+3. **Commit** your changes (`git commit -m "Add: awesome feature"`)
+4. **Push** to your branch (`git push origin feature/awesome-feature`)
+5. **Open** a Pull Request
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines and feature ideas.
+
+## ⭐ Show Your Support
+
+If you found this project helpful, give it a ⭐ on GitHub!
+
 ## 👨‍💻 Author
 
 **Mustafizur Rahman Choudhury**
