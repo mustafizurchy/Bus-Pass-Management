@@ -127,4 +127,4 @@ If you found this project helpful, give it a ⭐ on GitHub!
 
 ## 📝 License
 
-This project is for educational purposes.
+This project is licensed under the [MIT License](LICENSE).
