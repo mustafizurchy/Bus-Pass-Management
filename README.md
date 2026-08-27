@@ -29,7 +29,7 @@ A desktop application built with Python for managing bus routes, fares, passes, 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/Bus-Pass-Management.git
+   git clone https://github.com/mustafizurchy/Bus-Pass-Management.git
    cd Bus-Pass-Management
    ```
 
